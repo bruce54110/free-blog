@@ -8,3 +8,4 @@
 - [Rust + PostgreSQL：deadpool 和 diesel 数据库连接池实战（四）](rust-websocket-rt4.md)
 - [我在 RTMate 里使用的高并发连接管理利器： DashMap（五）](rust-websocket-rt5.md)
 - [RTMate （WebSocket as A Service）中的消息的发布订阅机制](rust-websocket-rt6.md)
+- [RTMate 架构瘦身：从三模块到双核心，我们为什么要做"减法"](rust-websocket-rt7.md)
