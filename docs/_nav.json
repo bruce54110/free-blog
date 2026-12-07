@@ -24,16 +24,16 @@
         "activeMatch": "/work/db/"
       },
       {
-        "text": "AI",
-        "link": "/work/ai/",
-        "activeMatch": "/work/ai/"
-      },
-      {
         "text": "其他",
         "link": "/work/other/",
         "activeMatch": "/work/other/"
       }
     ]
+  },
+  {
+    "text": "AI",
+    "link": "/ai/",
+    "activeMatch": "/ai/"
   },
   {
     "text": "Rust",

@@ -16,11 +16,6 @@
     "type": "dir"
   },
   {
-    "name": "ai",
-    "label": "AI",
-    "type": "dir"
-  },
-  {
     "name": "other",
     "label": "其他",
     "type": "dir"
