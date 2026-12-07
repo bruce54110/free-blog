@@ -2,12 +2,12 @@
 pageType: home
 
 hero:
-  name: Free Blog
-  text: Free Blog website
-  tagline: This is My Blog website about code and life.
+  name: 在 AI 时代写代码
+  text: 技术笔记 × 思考沉淀 × AI 观察
+  tagline: 记录工程经验、读书所得，以及 AI 带来的真实变化。
   actions:
     - theme: brand
-      text: Start Reading
+      text: 进入博客
       link: /work/
     - theme: alt
       text: GitHub
